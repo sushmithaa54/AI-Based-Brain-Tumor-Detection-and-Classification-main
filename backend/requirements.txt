@@ -1,0 +1,16 @@
+fastapi
+uvicorn
+asyncpg
+transformers
+torch
+pillow
+python-multipart
+opencv-python
+numpy
+tensorflow
+tf-keras
+# JWT authentication dependencies
+python-jose[cryptography]
+passlib[bcrypt]
+python-multipart
+loguru
